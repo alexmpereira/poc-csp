@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>POC - Segurança com CSP</title>
+</head>
+<body>
+    <h1>Teste de Content Security Policy (CSP)</h1>
+    <p>Verifique o console do navegador (F12) para ver o CSP em ação.</p>
+
+    <script>
+        console.log("Este script inline será bloqueado!");
+        alert("XSS Atacado!");
+    </script>
+
+    <script src="https://evil-hacker.com/malicious.js"></script>
+</body>
+</html>
